@@ -2,13 +2,13 @@
 
 A real estate brokerage office focused on apartment listings and client acquisition. The website serves a dual purpose: showcasing available properties for rent or sale, and building a professional brand image to attract both property owners and potential buyers or renters. The business aims to establish credibility and trust in the local real estate market.
 
-Source: https://ad-31cb78fb.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מצאו את הבית המושלם עם סוכן הנדל&quot;ן שלכם — AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app
+URL: https://example.com
 Description: מחפשים דירה למכירה או השכרה? AD נכסים, משרד תיווך מוביל, מציג מגוון נכסים בלעדיים. היכנסו עכשיו למצוא את הנכס שחלמתם עליו ולהתחיל את הפרק הבא בחייכם.
 
 מצאו את הבית המושלם עם סוכן הנדל"ן שלכם — AD נכסים
@@ -460,7 +460,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## גלו את כל המודעות החמות של נכסים מחכים — AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app/listings
+URL: https://example.com/listings
 Description: עיינו במאגר המודעות המעודכן של AD נכסים: דירות יוקרה, נכסים מסחריים למכירה ועוד. סננו לפי מיקום ומחיר, ומצאו את ההזדמנות הנדל&quot;נית שאסור לכם לפספס.
 
 גלו את כל המודעות החמות של נכסים מחכים — AD נכסים
@@ -958,7 +958,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## בעלי נכסים, כך תמכרו או תשכירו מהר יותר — AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app/property-owners
+URL: https://example.com/property-owners
 Description: בעלי נכסים, AD נכסים מציעה לכם שירות שיווק אגרסיבי וממוקד להשכרה או מכירה מהירה. הצטרפו למאות לקוחות מרוצים וקבלו הערכת שווי מקצועית ללא התחייבות עוד היום.
 
 בעלי נכסים, כך תמכרו או תשכירו מהר יותר — AD נכסים
@@ -1381,7 +1381,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## הכירו את המשרד שמאחורי העסקאות המנצחות — AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app/about
+URL: https://example.com/about
 Description: AD נכסים הוא משרד תיווך עם מוניטין של אמינות ומקצועיות בשוק הנדל&quot;ן אורצ&#39;רד. קראו על הגישה שלנו, הצוות המנוסה והמחויבות להפוך כל חיפוש נכס לחוויה מוצלחת ובטוחה.
 
 הכירו את המשרד שמאחורי העסקאות המנצחות — AD נכסים
@@ -1748,7 +1748,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## בואו נדבר על הנכס הבא שלכם עוד היום — AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים לצעד הנדל&quot;ני הבא? צרו קשר עם AD נכסים לייעוץ אישי, תיאום סיור בנכס או כל שאלה. המומחים שלנו זמינים להפוך את החלום שלכם למציאות. השאירו פרטים ונדאג לכל השאר.
 
 בואו נדבר על הנכס הבא שלכם עוד היום — AD נכסים
@@ -2172,7 +2172,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## מדיניות פרטיות
 
-URL: https://ad-31cb78fb.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2437,7 +2437,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## הצהרת נגישות
 
-URL: https://ad-31cb78fb.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2711,7 +2711,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## תנאי שימוש
 
-URL: https://ad-31cb78fb.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -3004,7 +3004,7 @@ AD נכסים – מובילים את שוק הנדל"ן בישראל עם שי�
 
 ## תודה שפניתם אלינו | AD נכסים
 
-URL: https://ad-31cb78fb.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: AD נכסים - תודה שפניתם אלינו | AD נכסים
 
 תודה שפניתם אלינו | AD נכסים
