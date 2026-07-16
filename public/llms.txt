@@ -1,0 +1,89 @@
+# AD נכסים — Generative Engine Optimization Map
+
+> A real estate brokerage office focused on apartment listings and client acquisition. The website serves a dual purpose: showcasing available properties for rent or sale, and building a professional brand image to attract both property owners and potential buyers or renters. The business aims to establish credibility and trust in the local real estate market.
+
+---
+
+## Pages
+
+### דף הבית
+https://ad-31cb78fb.zappy5.app
+מחפשים דירה למכירה או השכרה? AD נכסים, משרד תיווך מוביל, מציג מגוון נכסים בלעדיים. היכנסו עכשיו למצוא את הנכס שחלמתם עליו ולהתחיל את הפרק הבא בחייכם.
+
+### מודעות
+https://ad-31cb78fb.zappy5.app/listings
+עיינו במאגר המודעות המעודכן של AD נכסים: דירות יוקרה, נכסים מסחריים למכירה ועוד. סננו לפי מיקום ומחיר, ומצאו את ההזדמנות הנדל&quot;נית שאסור לכם לפספס.
+
+### בעלי נכסים
+https://ad-31cb78fb.zappy5.app/property-owners
+בעלי נכסים, AD נכסים מציעה לכם שירות שיווק אגרסיבי וממוקד להשכרה או מכירה מהירה. הצטרפו למאות לקוחות מרוצים וקבלו הערכת שווי מקצועית ללא התחייבות עוד היום.
+
+### אודות
+https://ad-31cb78fb.zappy5.app/about
+AD נכסים הוא משרד תיווך עם מוניטין של אמינות ומקצועיות בשוק הנדל&quot;ן אורצ&#39;רד. קראו על הגישה שלנו, הצוות המנוסה והמחויבות להפוך כל חיפוש נכס לחוויה מוצלחת ובטוחה.
+
+### צור קשר
+https://ad-31cb78fb.zappy5.app/contact
+מוכנים לצעד הנדל&quot;ני הבא? צרו קשר עם AD נכסים לייעוץ אישי, תיאום סיור בנכס או כל שאלה. המומחים שלנו זמינים להפוך את החלום שלכם למציאות. השאירו פרטים ונדאג לכל השאר.
+
+### תודה שפניתם אלינו | AD נכסים
+https://ad-31cb78fb.zappy5.app/thank-you
+AD נכסים - תודה שפניתם אלינו | AD נכסים
+
+## Legal & Policy
+
+### Privacy Policy
+https://ad-31cb78fb.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ad-31cb78fb.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ad-31cb78fb.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://ad-31cb78fb.zappy5.app/contact
+- Endpoint: https://ad-31cb78fb.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About AD נכסים
+A real estate brokerage office focused on apartment listings and client acquisition. The website serves a dual purpose: showcasing available properties for rent or sale, and building a professional brand image to attract both property owners and potential buyers or renters. The business aims to establish credibility and trust in the local real estate market.
+
+## Target Audience
+- בעלי דירות ורוכשי דירות פוטנציאליים
+- בעלי דירות קיימים
+- רוכשי דירות פוטנציאליים
+- משקיעי נדל"ן
+- רוכשי דירות יוקרה
+- שוכרים
+
+## Industry
+Real Estate
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://ad-31cb78fb.zappy5.app/sitemap.xml
+- Robots: https://ad-31cb78fb.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://ad-31cb78fb.zappy5.app/llms-full.txt
